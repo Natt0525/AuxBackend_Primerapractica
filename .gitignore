@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+.env
+*.log
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+.chrome-*-profile/
+.endpoint-capture-profile/
+.jwt-*-profile/
+.scalar-*-profile*/
+.auth-capture-profile*/
+.pdf-evidencias-profile/
+capturas-endpoints/
+captura-scalar.png
+capturas-*.pdf
+*.zip
+ESTADO_ACTUAL.md
+Practica TAW-251 - Sistema de Cine con NestJS.pdf
